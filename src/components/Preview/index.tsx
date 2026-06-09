@@ -20,12 +20,43 @@ const Preview = forwardRef<HTMLDivElement>((_, ref) => {
     >
       <PaperBackground paperStyle={paperStyle}>
         <InkSpots spots={inkSpots} />
-        <TypewriterText
-          chars={renderedChars}
-          fontFamily={selectedFont.fontFamily}
-          fontSize={settings.fontSize}
-          ghostIntensity={settings.ghostIntensity}
-        />
+        <div className="flex flex-col h-full">
+          {settings.header && (
+            <div
+              className="px-12 md:px-16 pt-12 md:pt-16 text-center font-bold"
+              style={{
+                fontFamily: selectedFont.fontFamily,
+                fontSize: `${settings.fontSize * 1.5}px`,
+                lineHeight: `${settings.fontSize * 2}px`,
+                color: '#3d2b1f',
+                letterSpacing: '2px',
+              }}
+            >
+              {settings.header}
+            </div>
+          )}
+          <div className="flex-1">
+            <TypewriterText
+              chars={renderedChars}
+              fontFamily={selectedFont.fontFamily}
+              fontSize={settings.fontSize}
+              ghostIntensity={settings.ghostIntensity}
+            />
+          </div>
+          {settings.footer && (
+            <div
+              className="px-12 md:px-16 pb-12 md:pb-16 text-right"
+              style={{
+                fontFamily: selectedFont.fontFamily,
+                fontSize: `${settings.fontSize}px`,
+                lineHeight: `${settings.fontSize * 1.8}px`,
+                color: '#3d2b1f',
+              }}
+            >
+              {settings.footer}
+            </div>
+          )}
+        </div>
       </PaperBackground>
     </div>
   );

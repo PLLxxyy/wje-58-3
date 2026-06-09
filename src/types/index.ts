@@ -1,5 +1,7 @@
 export interface EffectSettings {
   text: string;
+  header: string;
+  footer: string;
   font: string;
   fontSize: number;
   errorRate: number;

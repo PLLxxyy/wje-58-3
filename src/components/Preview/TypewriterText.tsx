@@ -13,7 +13,7 @@ export default function TypewriterText({ chars, fontFamily, fontSize, ghostInten
 
   return (
     <div
-      className="p-12 md:p-16 leading-relaxed select-none whitespace-pre-wrap break-words"
+      className="px-12 md:px-16 py-6 md:py-8 leading-relaxed select-none whitespace-pre-wrap break-words"
       style={{
         fontFamily,
         fontSize: `${fontSize}px`,
