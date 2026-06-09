@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`inkGenerator > 固定 seed 结果稳定性 > 第一个墨点位置在固定 seed 下应可预测 1`] = `
+{
+  "opacity": 0.21036736968449932,
+  "size": 3.4640432098765435,
+  "type": "dot",
+  "x": 330.5281207133059,
+  "y": 13.88460219478738,
+}
+`;

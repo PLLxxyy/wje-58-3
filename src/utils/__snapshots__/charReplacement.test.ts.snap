@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`charReplacement > 固定 seed 结果稳定性 > 错字位置在固定 seed 下应可预测 1`] = `
+[
+  2,
+  7,
+  8,
+  12,
+]
+`;
